@@ -34,7 +34,7 @@ jobs:
           test -f dist/last30days.skill
 
       - name: Attest .skill artifact provenance
-        uses: actions/attest-build-provenance@v4
+        uses: actions/attest-build-provenance@v4.1.0
         with:
           subject-path: dist/last30days.skill
 
